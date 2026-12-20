@@ -8,6 +8,8 @@ GoHackersCloud's public partner education hub provides practical, no-cost self-s
 
 ## Start here
 
+[**Explore the complete 20-module Partner Success Playbook**](playbooks/README.md) · [Downloadable editable planning worksheets](templates/README.md).
+
 | Resource | What to do |
 | --- | --- |
 | [Getting started](getting-started/README.md) | Build a seven-day learning routine and understand the approval journey. |
@@ -22,7 +24,7 @@ GoHackersCloud's public partner education hub provides practical, no-cost self-s
 | [Personal planning workbook](templates/PARTNER-WORKBOOK.md) | Make your own private copy; never submit personal data here. |
 | [Application information](application/README.md) | Understand the proposed fields and review process. |
 | [Program principles](program-policies/README.md) | Learn the rules for claims, referrals and privacy. |
-| [20-module roadmap](docs/CURRICULUM.md) | See starter content and future expansion plans. |
+| [20-module roadmap](docs/CURRICULUM.md) | Find the complete public self-study playbooks and learning objectives. |
 
 ## Learn cybersecurity first
 

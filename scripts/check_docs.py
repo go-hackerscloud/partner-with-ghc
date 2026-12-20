@@ -14,6 +14,25 @@ class DocumentationChecks(unittest.TestCase):
     def test_roadmap(self):
         text = (ROOT / "docs/CURRICULUM.md").read_text()
         self.assertEqual(re.findall(r"^\| (P\d\d) ", text, re.M), [f"P{i:02d}" for i in range(1, 21)])
+    def test_complete_playbooks(self):
+        index = (ROOT / "playbooks/README.md").read_text()
+        modules = sorted((ROOT / "playbooks").glob("p[0-9][0-9]-*.md"))
+        self.assertEqual(len(modules), 20)
+        for i, file in enumerate(modules, 1):
+            self.assertTrue(file.name.startswith(f"p{i:02d}-"))
+            self.assertIn(f"({file.name})", index)
+            body = file.read_text()
+            for section in ("Learning objective", "Practical method", "Worked example", "DIY exercise", "Review and improvement"):
+                self.assertIn(f"## {section}", body, file.name)
+            self.assertIn("Keep all completed exercises private", body)
+        curriculum = (ROOT / "docs/CURRICULUM.md").read_text()
+        self.assertEqual(curriculum.count("[Full playbook]"), 20)
+    def test_worksheets(self):
+        index = (ROOT / "templates/README.md").read_text()
+        for item in ("ROLE-FIT", "GOAL-PLANNER", "CONTENT-CALENDAR", "CLAIMS-AND-OUTREACH", "METRICS-REVIEW", "INSTITUTIONAL-BRIEF"):
+            self.assertIn(f"({item}.md)", index)
+            self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
+        self.assertIn("Never submit completed worksheets", index)
     def test_intake_disabled(self):
         text = (ROOT / "application/README.md").read_text()
         self.assertIn("Application intake is disabled", text)
