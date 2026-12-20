@@ -1,3 +1,35 @@
 # Partner with GHC
 
-Public Partner Success Hub for GoHackersCloud. Documentation foundation is under development; partner application intake is not enabled.
+**Learn. Share responsibly. Grow with purpose.**
+
+GoHackersCloud's public partner education hub provides practical, no-cost self-study guidance for prospective campus ambassadors, creators, affiliate partners, technical educators, academic partners and business development partners.
+
+> **Development preview — application intake is not enabled by this repository.** Reading these guides or completing a workbook does not confer partner status, employment, referral eligibility or entitlement to compensation.
+
+## Start here
+
+| Resource | What to do |
+| --- | --- |
+| [Getting started](getting-started/README.md) | Build a seven-day learning routine and understand the approval journey. |
+| [Choose a partner category](partner-categories/README.md) | Select the role that fits your strengths. |
+| [Understand GHC](ghc-product-guide/README.md) | Learn the difference between Foundation, Academy, labs and assessments. |
+| [Self-assessment](self-assessment/README.md) | Identify your strengths, gaps and capacity. |
+| [Set goals](goal-setting/README.md) | Define a measurable, ethical 30-day experiment. |
+| [Discover learner pain points](customer-pain-points/README.md) | Listen before suggesting a learning resource. |
+| [Marketing strategies](marketing-strategies/README.md) | Create useful content and permission-based outreach. |
+| [Sales playbook](sales-playbooks/README.md) | Qualify needs and handle questions without pressure. |
+| [30-60-90-day roadmap](success-roadmaps/README.md) | Progress from preparation to reviewed collaborations. |
+| [Personal planning workbook](templates/PARTNER-WORKBOOK.md) | Make your own private copy; never submit personal data here. |
+| [Application information](application/README.md) | Understand the proposed fields and review process. |
+| [Program principles](program-policies/README.md) | Learn the rules for claims, referrals and privacy. |
+| [20-module roadmap](docs/CURRICULUM.md) | See starter content and future expansion plans. |
+
+## Learn cybersecurity first
+
+Explore [Learn with GHC](https://github.com/go-hackerscloud/learn-with-ghc), [GHC Foundation](https://foundation.gohackerscloud.com/), and [the public labs overview](https://gohackerscloud.com/hands-on-cybersecurity-labs). Access to individual labs, courses and assessments varies.
+
+## Help improve this hub
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Submit only original, non-sensitive educational suggestions. Do not use GitHub issues, pull requests or discussions to apply or disclose personal information.
+
+No general redistribution license has been selected. Do not assume unrestricted rights to GHC brand assets or paid learning materials.
