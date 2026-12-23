@@ -1,0 +1,72 @@
+{
+  "version": "GHC-PARTNER-CAMPAIGN-1",
+  "common": [
+    "Identify a fictional audience and a specific learning need.",
+    "Verify factual product descriptions and avoid guaranteed income, jobs, certification or access.",
+    "Use original or authorized materials and disclose any hypothetical commercial relationship.",
+    "Do not contact anyone, collect personal data or publish the draft; permission and review are separate prerequisites.",
+    "Use fictional aggregate measures, document uncertainties and identify a stop condition."
+  ],
+  "tracks": [
+    {
+      "category": "Campus ambassador",
+      "id": "campus",
+      "title": "Campus learning circle",
+      "channel": "Fictional campus club notice and workshop outline",
+      "deliverable": "One draft notice, a 30-minute session agenda and a fictional feedback summary.",
+      "copy": "Draft only: Curious about how cybersecurity concepts connect to practical learning? Our proposed learning circle would explore foundational concepts and ways to practise safely in an authorized environment.",
+      "measure": "Fictional attendance intent, questions answered and understanding before/after the session.",
+      "stop": "Stop if the club or institution has not approved the activity or participation is pressured."
+    },
+    {
+      "category": "Creator partner",
+      "id": "creator",
+      "title": "Three-part learning explainer",
+      "channel": "Unpublished short video, carousel or blog series",
+      "deliverable": "Three original outlines: explain a concept, demonstrate a safe learning example, and recap the takeaway.",
+      "copy": "Draft only: In this concept series, we would explain a security principle, show a safe training example and share questions to guide further study. Learning outcomes depend on practice.",
+      "measure": "Fictional saves, completion rate and quality of learning questions.",
+      "stop": "Stop if source rights, product claims, or commercial disclosure cannot be verified."
+    },
+    {
+      "category": "Affiliate partner",
+      "id": "affiliate",
+      "title": "Permission-based resource recommendation",
+      "channel": "Unsent one-to-one educational response",
+      "deliverable": "A fictional learner-needs note, two resource comparisons and an example disclosure.",
+      "copy": "Draft only: You mentioned wanting to practise security fundamentals. If you choose to explore further, compare the learning objectives and access requirements before deciding. Any future commercial relationship would be disclosed.",
+      "measure": "Fictional opt-in interest, relevant questions and opt-outs; no conversion or commission attribution.",
+      "stop": "Stop if permission is absent or withdrawn, or pricing, terms or disclosure are unverified."
+    },
+    {
+      "category": "Technical partner",
+      "id": "technical",
+      "title": "Safe hands-on learning demonstration",
+      "channel": "Unpublished technical workshop plan",
+      "deliverable": "A demonstration agenda, authorized lab boundary, prerequisites and a debrief.",
+      "copy": "Draft only: This proposed technical session would demonstrate a defensive security concept using a controlled training environment, followed by a discussion of observations and safe next steps.",
+      "measure": "Fictional task completion, conceptual understanding and reported safety concerns.",
+      "stop": "Stop if the lab boundary, use authorization, isolation or material rights are unclear."
+    },
+    {
+      "category": "Academic partner",
+      "id": "academic",
+      "title": "Curriculum alignment workshop",
+      "channel": "Unsent faculty briefing and fictional workshop proposal",
+      "deliverable": "A curriculum crosswalk, learning outcomes, prerequisites and a faculty discussion agenda.",
+      "copy": "Draft only: This proposed faculty workshop would explore how hands-on security learning could complement selected curriculum objectives. Any institutional use would require separate review and agreement.",
+      "measure": "Fictional objective coverage, faculty feedback and accessibility gaps.",
+      "stop": "Stop if institutional approval, learner privacy or curriculum alignment remains unresolved."
+    },
+    {
+      "category": "Business partner",
+      "id": "business",
+      "title": "Institutional discovery conversation",
+      "channel": "Unsent B2B discovery brief",
+      "deliverable": "A fictional organization needs brief, five discovery questions and a proposal outline without commercial terms.",
+      "copy": "Draft only: We would explore your team's security learning objectives, current practical training gaps and constraints before considering a suitable learning approach. This is not a proposal or commitment.",
+      "measure": "Fictional needs validated, unresolved constraints and agreed hypothetical next questions.",
+      "stop": "Stop if contact permission is missing, scope is unclear or commercial commitments have not been approved."
+    }
+  ]
+}

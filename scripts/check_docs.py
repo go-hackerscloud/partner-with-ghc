@@ -69,6 +69,28 @@ class DocumentationChecks(unittest.TestCase):
         self.assertIn("Never publish or submit completed worksheets",
                       (ROOT / "templates/READINESS-REFLECTION.md").read_text())
 
+    def test_campaign_toolkit(self):
+        data = json.loads((ROOT / "docs/partner-campaign-map-v1.json").read_text())
+        self.assertEqual(set(data), {"version", "common", "tracks"})
+        self.assertEqual(data["version"], "GHC-PARTNER-CAMPAIGN-1")
+        learning = json.loads((ROOT / "docs/partner-learning-map-v1.json").read_text())
+        self.assertEqual([(t["id"], t["category"]) for t in data["tracks"]],
+                         [(t["id"], t["category"]) for t in learning["tracks"]])
+        body = (ROOT / "campaigns/README.md").read_text()
+        self.assertEqual(len(data["common"]), 5)
+        for prompt in data["common"]:
+            self.assertIn(prompt, body)
+        for track in data["tracks"]:
+            self.assertEqual(set(track), {"id", "category", "title", "channel", "deliverable", "copy", "measure", "stop"})
+            for key in ("category", "title", "channel", "deliverable", "copy", "measure", "stop"):
+                self.assertIn(track[key], body)
+            self.assertTrue(track["copy"].startswith("Draft only:"))
+            self.assertTrue(track["stop"].startswith("Stop if"))
+        self.assertNotIn("https://", body)
+        self.assertNotIn("<form", body.lower())
+        for item in ("CAMPAIGN-BRIEF", "CAMPAIGN-REVIEW"):
+            self.assertIn(f"({item}.md)", (ROOT / "templates/README.md").read_text())
+            self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
     def test_intake_disabled(self):
         text = (ROOT / "application/README.md").read_text()
         self.assertIn("Application intake is disabled", text)
