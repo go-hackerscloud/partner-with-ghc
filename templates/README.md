@@ -11,4 +11,7 @@ Make local copies and use fictional or anonymized information. Never submit comp
 - [Institutional discovery brief](INSTITUTIONAL-BRIEF.md)
 - [Private partner preparation reflection](READINESS-REFLECTION.md)
 
+- [Campaign brief](CAMPAIGN-BRIEF.md)
+- [Campaign review and measurement](CAMPAIGN-REVIEW.md)
+
 [Return to the playbooks](../playbooks/README.md).

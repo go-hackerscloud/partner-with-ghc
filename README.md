@@ -18,6 +18,7 @@ GoHackersCloud's public partner education hub provides practical, no-cost self-s
 | [Self-assessment](self-assessment/README.md) | Identify your strengths, gaps and capacity. |
 | [Set goals](goal-setting/README.md) | Define a measurable, ethical 30-day experiment. |
 | [Discover learner pain points](customer-pain-points/README.md) | Listen before suggesting a learning resource. |
+| [Campaign toolkit](campaigns/README.md) | Rehearse six role-specific campaigns with private planning and review worksheets. |
 | [Marketing strategies](marketing-strategies/README.md) | Create useful content and permission-based outreach. |
 | [Sales playbook](sales-playbooks/README.md) | Qualify needs and handle questions without pressure. |
 | [30-60-90-day roadmap](success-roadmaps/README.md) | Progress from preparation to reviewed collaborations. |
