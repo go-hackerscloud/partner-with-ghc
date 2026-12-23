@@ -1,0 +1,188 @@
+{
+  "version": "GHC-PARTNER-PREPARATION-1",
+  "modules": [
+    {
+      "id": "P01",
+      "title": "Welcome and prepare",
+      "path": "playbooks/p01-welcome.md"
+    },
+    {
+      "id": "P02",
+      "title": "Understand GHC products and services",
+      "path": "playbooks/p02-product-knowledge.md"
+    },
+    {
+      "id": "P03",
+      "title": "Choose a partnership category",
+      "path": "playbooks/p03-choose-a-role.md"
+    },
+    {
+      "id": "P04",
+      "title": "Strengths, skills and improvement",
+      "path": "playbooks/p04-self-assessment.md"
+    },
+    {
+      "id": "P05",
+      "title": "Set SMART partner goals",
+      "path": "playbooks/p05-smart-goals.md"
+    },
+    {
+      "id": "P06",
+      "title": "Discover real learner pain points",
+      "path": "playbooks/p06-pain-points.md"
+    },
+    {
+      "id": "P07",
+      "title": "Understand target audiences",
+      "path": "playbooks/p07-audience.md"
+    },
+    {
+      "id": "P08",
+      "title": "Build a credible personal brand",
+      "path": "playbooks/p08-personal-brand.md"
+    },
+    {
+      "id": "P09",
+      "title": "Organic social media marketing",
+      "path": "playbooks/p09-social-media.md"
+    },
+    {
+      "id": "P10",
+      "title": "Permission-based organic lead generation",
+      "path": "playbooks/p10-lead-generation.md"
+    },
+    {
+      "id": "P11",
+      "title": "Create ethical learning stories",
+      "path": "playbooks/p11-storytelling.md"
+    },
+    {
+      "id": "P12",
+      "title": "Permission-based email and WhatsApp",
+      "path": "playbooks/p12-email-whatsapp.md"
+    },
+    {
+      "id": "P13",
+      "title": "Campus engagement",
+      "path": "playbooks/p13-campus-ambassador.md"
+    },
+    {
+      "id": "P14",
+      "title": "Workshops and webinars",
+      "path": "playbooks/p14-webinars-workshops.md"
+    },
+    {
+      "id": "P15",
+      "title": "Institutional and business outreach",
+      "path": "playbooks/p15-institutional-b2b.md"
+    },
+    {
+      "id": "P16",
+      "title": "Responsible sales and objection handling",
+      "path": "playbooks/p16-sales-conversations.md"
+    },
+    {
+      "id": "P17",
+      "title": "Performance measurement and improvement",
+      "path": "playbooks/p17-performance-measurement.md"
+    },
+    {
+      "id": "P18",
+      "title": "Ethics, disclosures and program boundaries",
+      "path": "playbooks/p18-ethical-marketing.md"
+    },
+    {
+      "id": "P19",
+      "title": "30–60–90-day partner roadmap",
+      "path": "playbooks/p19-ninety-day-plan.md"
+    },
+    {
+      "id": "P20",
+      "title": "Continuous improvement and leadership",
+      "path": "playbooks/p20-continuous-improvement.md"
+    }
+  ],
+  "core": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P18"
+  ],
+  "tracks": [
+    {
+      "id": "campus",
+      "category": "Campus ambassador",
+      "focus": [
+        "P10",
+        "P12",
+        "P13",
+        "P14"
+      ],
+      "exercise": "Draft a fictional campus learning event: audience, agenda, permission boundaries and a private reflection."
+    },
+    {
+      "id": "creator",
+      "category": "Creator partner",
+      "focus": [
+        "P08",
+        "P09",
+        "P11",
+        "P16"
+      ],
+      "exercise": "Draft a truthful concept explainer and a short disclosure checklist; use original or approved material."
+    },
+    {
+      "id": "affiliate",
+      "category": "Affiliate partner",
+      "focus": [
+        "P09",
+        "P10",
+        "P12",
+        "P16"
+      ],
+      "exercise": "Draft fictional permission-based resource recommendations and disclosure language without live links or earnings claims."
+    },
+    {
+      "id": "technical",
+      "category": "Technical partner",
+      "focus": [
+        "P08",
+        "P11",
+        "P14",
+        "P16"
+      ],
+      "exercise": "Plan a safe demonstration in an authorized training environment, with objectives, limits and a debrief."
+    },
+    {
+      "id": "academic",
+      "category": "Academic partner",
+      "focus": [
+        "P13",
+        "P14",
+        "P15",
+        "P16"
+      ],
+      "exercise": "Draft a fictional curriculum alignment and faculty-led workshop outline, without learner records or institutional commitments."
+    },
+    {
+      "id": "business",
+      "category": "Business partner",
+      "focus": [
+        "P10",
+        "P12",
+        "P15",
+        "P16"
+      ],
+      "exercise": "Draft a fictional institutional discovery brief and next-step questions, without contact details, pricing commitments or outreach."
+    }
+  ],
+  "reflection": [
+    "P17",
+    "P19",
+    "P20"
+  ]
+}

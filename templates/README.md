@@ -9,5 +9,6 @@ Make local copies and use fictional or anonymized information. Never submit comp
 - [Ethical claims and outreach checklist](CLAIMS-AND-OUTREACH.md)
 - [Aggregate performance review](METRICS-REVIEW.md)
 - [Institutional discovery brief](INSTITUTIONAL-BRIEF.md)
+- [Private partner preparation reflection](READINESS-REFLECTION.md)
 
 [Return to the playbooks](../playbooks/README.md).

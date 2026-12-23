@@ -8,7 +8,7 @@ GoHackersCloud's public partner education hub provides practical, no-cost self-s
 
 ## Start here
 
-[**Explore the complete 20-module Partner Success Playbook**](playbooks/README.md) · [Downloadable editable planning worksheets](templates/README.md).
+[**Explore the complete 20-module Partner Success Playbook**](playbooks/README.md) · [Downloadable editable planning worksheets](templates/README.md) · [Choose your role-based preparation path](learning-paths/README.md).
 
 | Resource | What to do |
 | --- | --- |

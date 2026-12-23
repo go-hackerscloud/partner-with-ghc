@@ -10,3 +10,5 @@
 | Business | Business development professional | Identify a qualified enterprise licensing opportunity | Separate commercial agreement |
 
 Choose one primary category initially. Technical authority, commissions, titles and access are never inferred from category selection.
+
+For optional role-focused self-study, use the [six preparation paths](../learning-paths/README.md). They do not confer a role, approval or commercial authority.
