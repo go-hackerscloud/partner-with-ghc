@@ -13,3 +13,5 @@
 | "How much will I earn?" | No earnings are guaranteed. Written eligibility and payment rules must be approved before any commission is quoted. |
 
 For institutional opportunities, seek permission to introduce GHC's authorized representative. Do not negotiate or bind GHC without explicit authority.
+
+For deeper private role-play, use the [Partner Sales Enablement toolkit](ENABLEMENT.md), including discovery prompts, objections, escalation guidance and reusable worksheets. No actual sales activity is authorized.

@@ -1,0 +1,60 @@
+{
+  "version": "GHC-PARTNER-SALES-1",
+  "rules": [
+    "Ask permission before any future conversation; respect withdrawal and a refusal without follow-up.",
+    "Explore the need before suggesting a learning resource; present a suitable free option where appropriate.",
+    "Use verified official terms for product access, pricing, renewal, cancellation and refunds; never invent details.",
+    "Do not promise employment, certification, income, approval, discounts or guaranteed outcomes.",
+    "Use fictional inputs only in rehearsal; no live contact, applicant data, payments, referral codes, outreach or published material."
+  ],
+  "tracks": [
+    {
+      "id": "campus",
+      "category": "Campus ambassador",
+      "question": "What concept would your fictional student group most like to understand, and what time and accessibility constraints matter?",
+      "objection": "We cannot require students to buy anything.",
+      "response": "Practice response: Participation must remain voluntary. Start with suitable free learning resources; any paid option is optional and requires independently verified terms.",
+      "handoff": "Institutional or campus permission, event access and learner data questions go to the authorized GHC representative; do not collect student details."
+    },
+    {
+      "id": "creator",
+      "category": "Creator partner",
+      "question": "What learning problem would your fictional audience want explained?",
+      "objection": "Can we promise job placement to increase engagement?",
+      "response": "Practice response: No. Explain the learning objectives and what a practice activity covers; never guarantee employment or outcomes.",
+      "handoff": "Unclear asset rights, claims and sponsorship terms require authorized review before any future publication."
+    },
+    {
+      "id": "affiliate",
+      "category": "Affiliate partner",
+      "question": "What practice goal, time and budget constraints would the fictional learner have?",
+      "objection": "Can I guarantee a commission or provide a special discount?",
+      "response": "Practice response: No. Written eligibility, compensation and any discounts must be independently authorized. Recommend resources based on fit, not compensation.",
+      "handoff": "Refer unverifiable commercial, checkout or refund questions to authorized official support; no referral links or payment handling."
+    },
+    {
+      "id": "technical",
+      "category": "Technical partner",
+      "question": "Which defensive security objective and prerequisite skills would a fictional cohort need?",
+      "objection": "Can we demonstrate on a real external system?",
+      "response": "Practice response: No. Demonstrate only within explicitly authorized controlled training environments, with a clear scope and safety limits.",
+      "handoff": "Unclear lab authorization, access or technical requirements require authorized technical support review."
+    },
+    {
+      "id": "academic",
+      "category": "Academic partner",
+      "question": "Which fictional curriculum learning outcomes and assessment constraints need alignment?",
+      "objection": "Can we promise certification or academic credit?",
+      "response": "Practice response: No. Map learning objectives and clarify that recognition, credit and credentials depend on separate institutional or issuer decisions.",
+      "handoff": "Faculty approval, accessibility, institutional procurement and learner privacy require an authorized institutional review."
+    },
+    {
+      "id": "business",
+      "category": "Business partner",
+      "question": "What fictional organizational learning gap, target cohort and evaluation criteria need discovery?",
+      "objection": "Can you commit to a pilot price and service-level agreement today?",
+      "response": "Practice response: No. Gather high-level fictional requirements and refer terms, security assurances and any pilot commitments to an authorized representative.",
+      "handoff": "Commercial terms, procurement, security review, data handling and contractual commitments require the designated GHC authority."
+    }
+  ]
+}
