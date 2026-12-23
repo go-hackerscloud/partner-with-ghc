@@ -17,4 +17,7 @@ Make local copies and use fictional or anonymized information. Never submit comp
 - [Sales discovery rehearsal](SALES-DISCOVERY.md)
 - [Objection and escalation rehearsal](SALES-REVIEW.md)
 
+- [Weekly and monthly success review](SUCCESS-REVIEW.md)
+- [30/60/90-day improvement plan](SUCCESS-PLAN.md)
+
 [Return to the playbooks](../playbooks/README.md).

@@ -22,6 +22,7 @@ GoHackersCloud's public partner education hub provides practical, no-cost self-s
 | [Marketing strategies](marketing-strategies/README.md) | Create useful content and permission-based outreach. |
 | [Sales enablement toolkit](sales-playbooks/ENABLEMENT.md) | Rehearse discovery, objections and authorized handoffs for six roles. |
 | [Sales playbook](sales-playbooks/README.md) | Qualify needs and handle questions without pressure. |
+| [Partner Success Handbook](success-roadmaps/HANDBOOK.md) | Rehearse weekly/monthly reviews, role-specific milestones and safe escalation. |
 | [30-60-90-day roadmap](success-roadmaps/README.md) | Progress from preparation to reviewed collaborations. |
 | [Personal planning workbook](templates/PARTNER-WORKBOOK.md) | Make your own private copy; never submit personal data here. |
 | [Application information](application/README.md) | Understand the proposed fields and review process. |
