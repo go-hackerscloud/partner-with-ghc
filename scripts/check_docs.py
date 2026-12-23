@@ -1,5 +1,6 @@
 from pathlib import Path
 import re
+import json
 import unittest
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,6 +34,41 @@ class DocumentationChecks(unittest.TestCase):
             self.assertIn(f"({item}.md)", index)
             self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
         self.assertIn("Never submit completed worksheets", index)
+    def test_learning_map(self):
+        data = json.loads((ROOT / "docs/partner-learning-map-v1.json").read_text())
+        self.assertEqual(data["version"], "GHC-PARTNER-PREPARATION-1")
+        self.assertEqual(set(data), {"version", "modules", "core", "tracks", "reflection"})
+        expected = [f"P{i:02d}" for i in range(1, 21)]
+        self.assertEqual([m["id"] for m in data["modules"]], expected)
+        listed = {m["id"]: m["path"] for m in data["modules"]}
+        page = (ROOT / "learning-paths/README.md").read_text()
+        for module in data["modules"]:
+            self.assertEqual(set(module), {"id", "title", "path"})
+            self.assertRegex(module["path"], r"^playbooks/p[0-9]{2}-[a-z0-9-]+\.md$")
+            self.assertTrue(module["path"].startswith("playbooks/" + module["id"].lower() + "-"))
+            self.assertTrue((ROOT / module["path"]).is_file())
+            self.assertIn(module["title"], (ROOT / "playbooks/README.md").read_text())
+        labels = ["Campus ambassador", "Creator partner", "Affiliate partner",
+                  "Technical partner", "Academic partner", "Business partner"]
+        self.assertEqual([t["category"] for t in data["tracks"]], labels)
+        self.assertEqual([t["id"] for t in data["tracks"]],
+                         ["campus", "creator", "affiliate", "technical", "academic", "business"])
+        covered = set()
+        for track in data["tracks"]:
+            ids = data["core"] + track["focus"] + data["reflection"]
+            self.assertEqual(set(track), {"id", "category", "focus", "exercise"})
+            self.assertEqual(len(track["focus"]), 4)
+            self.assertEqual(len(ids), len(set(ids)))
+            self.assertTrue(set(ids) <= set(expected))
+            self.assertIn(track["category"], page)
+            self.assertIn(track["exercise"], page)
+            for module_id in ids:
+                self.assertIn("../" + listed[module_id], page)
+            covered.update(ids)
+        self.assertEqual(covered, set(expected))
+        self.assertIn("Never publish or submit completed worksheets",
+                      (ROOT / "templates/READINESS-REFLECTION.md").read_text())
+
     def test_intake_disabled(self):
         text = (ROOT / "application/README.md").read_text()
         self.assertIn("Application intake is disabled", text)
