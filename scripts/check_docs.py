@@ -112,6 +112,31 @@ class DocumentationChecks(unittest.TestCase):
         for item in ("SALES-DISCOVERY", "SALES-REVIEW"):
             self.assertIn(f"({item}.md)", (ROOT / "templates/README.md").read_text())
             self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
+    def test_success_handbook(self):
+        data = json.loads((ROOT / "docs/partner-success-map-v1.json").read_text())
+        sales = json.loads((ROOT / "docs/partner-sales-map-v1.json").read_text())
+        self.assertEqual(set(data), {"version", "cadence", "rules", "tracks"})
+        self.assertEqual(data["version"], "GHC-PARTNER-SUCCESS-1")
+        self.assertEqual([(t["id"], t["category"]) for t in data["tracks"]],
+                         [(t["id"], t["category"]) for t in sales["tracks"]])
+        self.assertEqual([c["id"] for c in data["cadence"]], ["weekly", "monthly"])
+        body = (ROOT / "success-roadmaps/HANDBOOK.md").read_text()
+        for item in data["cadence"]:
+            self.assertEqual(set(item), {"id", "label", "prompt"})
+            self.assertIn(item["label"], body)
+            self.assertIn(item["prompt"], body)
+        for rule in data["rules"]:
+            self.assertIn(rule, body)
+        for track in data["tracks"]:
+            self.assertEqual(set(track), {"id", "category", "day30", "day60", "day90", "support"})
+            for key in ("category", "day30", "day60", "day90", "support"):
+                self.assertIn(track[key], body)
+        self.assertIn("not verified attendance", body)
+        self.assertNotIn("https://", body)
+        self.assertNotIn("<form", body.lower())
+        for item in ("SUCCESS-REVIEW", "SUCCESS-PLAN"):
+            self.assertIn(f"({item}.md)", (ROOT / "templates/README.md").read_text())
+            self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
     def test_intake_disabled(self):
         text = (ROOT / "application/README.md").read_text()
         self.assertIn("Application intake is disabled", text)

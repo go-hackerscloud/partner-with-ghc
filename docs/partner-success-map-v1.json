@@ -1,0 +1,72 @@
+{
+  "version": "GHC-PARTNER-SUCCESS-1",
+  "cadence": [
+    {
+      "id": "weekly",
+      "label": "Weekly review",
+      "prompt": "Review the current recorded checkpoint, one learning activity, one unresolved question and the next private practice step. Stop on any consent, safety or accuracy concern."
+    },
+    {
+      "id": "monthly",
+      "label": "Monthly review",
+      "prompt": "Revisit the 30/60/90-day practice plan, recorded checkpoint coverage, accessibility, fictional feedback themes and one improvement. Escalate unresolved concerns without contacting anyone."
+    }
+  ],
+  "rules": [
+    "Treat checkpoints as private learning exercises, not deadlines, elapsed-time evidence, quotas or approval.",
+    "Use only fictional information and aggregate practice data. Do not collect or submit personal details, credentials or real performance.",
+    "Verify permission, accuracy, access rights and disclosures before any separately authorized activity; stop on unresolved issues.",
+    "Respect withdrawal and refusal. Do not follow up, send messages, publish, process payments or create referral activity during rehearsal.",
+    "No worksheet or review confers a partner title, approval, employment, earnings, commission, or activation."
+  ],
+  "tracks": [
+    {
+      "id": "campus",
+      "category": "Campus ambassador",
+      "day30": "Prepare a fictional campus learning-circle agenda and identify accessibility needs.",
+      "day60": "Rehearse a voluntary introductory session outline and a permission/opt-out discussion.",
+      "day90": "Review fictional learning questions, refine the agenda and identify an authorized institutional handoff.",
+      "support": "Clarify campus permission, accessibility and participation boundaries with the designated representative."
+    },
+    {
+      "id": "creator",
+      "category": "Creator partner",
+      "day30": "Prepare an original three-part educational content outline and source/rights notes.",
+      "day60": "Rehearse the explanation and review truthful claims, disclosures and accessibility.",
+      "day90": "Review simulated learning feedback and revise one explanation or format.",
+      "support": "Pause for authorized review if rights, claims, sponsorship disclosure or accessibility are unclear."
+    },
+    {
+      "id": "affiliate",
+      "category": "Affiliate partner",
+      "day30": "Compare suitable fictional learner-resource options and write a transparent disclosure draft.",
+      "day60": "Rehearse an opt-in recommendation and practise respecting refusal.",
+      "day90": "Review fictional questions and improve the resource comparison without tracking real purchases.",
+      "support": "Escalate unresolved referral terms, checkout, refund or permission questions; do not handle payments."
+    },
+    {
+      "id": "technical",
+      "category": "Technical partner",
+      "day30": "Plan a defensive learning demonstration with prerequisites and a controlled training boundary.",
+      "day60": "Rehearse the workshop outline, safe scope and debrief requirements.",
+      "day90": "Review fictional conceptual feedback and improve one technical explanation.",
+      "support": "Stop if explicit training authorization, isolation or material rights are unclear; seek authorized technical review."
+    },
+    {
+      "id": "academic",
+      "category": "Academic partner",
+      "day30": "Prepare a fictional curriculum alignment map and accessibility considerations.",
+      "day60": "Rehearse a faculty-led workshop with learning outcomes and a review checklist.",
+      "day90": "Review fictional cohort learning themes and propose a curriculum improvement.",
+      "support": "Refer institutional permission, learner privacy, credit and accessibility questions to designated authority."
+    },
+    {
+      "id": "business",
+      "category": "Business partner",
+      "day30": "Draft fictional institutional learning needs and discovery questions.",
+      "day60": "Rehearse a non-binding pilot outline with evaluation criteria and assumptions.",
+      "day90": "Review fictional pilot feedback and refine the discovery or learning plan.",
+      "support": "Escalate procurement, technical assurance, commercial and contractual questions without making commitments."
+    }
+  ]
+}

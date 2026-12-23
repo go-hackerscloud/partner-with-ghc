@@ -9,3 +9,5 @@
 Review weekly: What did I learn? What was useful? What feedback changed my approach? Did I respect consent and disclosure? What will I change next week?
 
 No deadline, purchase, recruitment quota or income result is required to use this educational roadmap.
+
+Continue with the [Partner Success Handbook](HANDBOOK.md) for private weekly and monthly check-ins, role-specific 30/60/90-day practice activities and support boundaries.
