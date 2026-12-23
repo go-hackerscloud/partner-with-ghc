@@ -91,6 +91,27 @@ class DocumentationChecks(unittest.TestCase):
         for item in ("CAMPAIGN-BRIEF", "CAMPAIGN-REVIEW"):
             self.assertIn(f"({item}.md)", (ROOT / "templates/README.md").read_text())
             self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
+    def test_sales_enablement(self):
+        data = json.loads((ROOT / "docs/partner-sales-map-v1.json").read_text())
+        campaigns = json.loads((ROOT / "docs/partner-campaign-map-v1.json").read_text())
+        self.assertEqual(set(data), {"version", "rules", "tracks"})
+        self.assertEqual(data["version"], "GHC-PARTNER-SALES-1")
+        self.assertEqual([(t["id"], t["category"]) for t in data["tracks"]],
+                         [(t["id"], t["category"]) for t in campaigns["tracks"]])
+        body = (ROOT / "sales-playbooks/ENABLEMENT.md").read_text()
+        for rule in data["rules"]:
+            self.assertIn(rule, body)
+        for track in data["tracks"]:
+            self.assertEqual(set(track), {"id", "category", "question", "objection", "response", "handoff"})
+            for key in ("category", "question", "objection", "response", "handoff"):
+                self.assertIn(track[key], body)
+            self.assertTrue(track["response"].startswith("Practice response:"))
+        self.assertNotIn("https://", body)
+        self.assertNotIn("<form", body.lower())
+        self.assertIn("No sales activity", body)
+        for item in ("SALES-DISCOVERY", "SALES-REVIEW"):
+            self.assertIn(f"({item}.md)", (ROOT / "templates/README.md").read_text())
+            self.assertTrue((ROOT / "templates" / f"{item}.md").is_file())
     def test_intake_disabled(self):
         text = (ROOT / "application/README.md").read_text()
         self.assertIn("Application intake is disabled", text)

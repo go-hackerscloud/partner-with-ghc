@@ -14,4 +14,7 @@ Make local copies and use fictional or anonymized information. Never submit comp
 - [Campaign brief](CAMPAIGN-BRIEF.md)
 - [Campaign review and measurement](CAMPAIGN-REVIEW.md)
 
+- [Sales discovery rehearsal](SALES-DISCOVERY.md)
+- [Objection and escalation rehearsal](SALES-REVIEW.md)
+
 [Return to the playbooks](../playbooks/README.md).
