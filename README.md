@@ -26,6 +26,7 @@ GoHackersCloud's public partner education hub provides practical, no-cost self-s
 | [30-60-90-day roadmap](success-roadmaps/README.md) | Progress from preparation to reviewed collaborations. |
 | [Personal planning workbook](templates/PARTNER-WORKBOOK.md) | Make your own private copy; never submit personal data here. |
 | [Application information](application/README.md) | Understand the proposed fields and review process. |
+| [TagMango affiliate guide](application/TAGMANGO-AFFILIATE-GUIDE.md) | Prepare for the intended single registration and approved multi-offering affiliate workflow. |
 | [Program principles](program-policies/README.md) | Learn the rules for claims, referrals and privacy. |
 | [20-module roadmap](docs/CURRICULUM.md) | Find the complete public self-study playbooks and learning objectives. |
 
